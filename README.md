@@ -50,7 +50,7 @@ A relationship was created between the two tables using Match ID.
 ![IPL Analysis Overview](IPL_Analysis_Overview.png..png)
 
 ### Page 2 – IPL Player & Match Analysis
-![IPL Player and Match Analysis](ipl%20analysis/IPL_Player_and_Match_Analysis.png.png)
+![IPL Player and Match Analysis](IPL_Player_and_Match_Analysis.png.png)
 
 ## 📁 Project Files
 - Power BI dashboard file (.pbix)
