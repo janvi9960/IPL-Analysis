@@ -47,7 +47,7 @@ A relationship was created between the two tables using Match ID.
 ## 📸 Dashboard Screenshots
 
 ### Page 1 – IPL Analysis Overview
-![IPL Analysis Overview](ipl%20analysis/IPL_Analysis_Overview.png..png)
+![IPL Analysis Overview](IPL_Analysis_Overview.png..png)
 
 ### Page 2 – IPL Player & Match Analysis
 ![IPL Player and Match Analysis](ipl%20analysis/IPL_Player_and_Match_Analysis.png.png)
