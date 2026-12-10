@@ -47,10 +47,10 @@ A relationship was created between the two tables using Match ID.
 ## 📸 Dashboard Screenshots
 
 ### Page 1 – IPL Analysis Overview
-![IPL Analysis Overview](IPL_Analysis_Overview.png)
+![IPL Analysis Overview](./IPL_Analysis_Overview.png)
 
 ### Page 2 – IPL Player & Match Analysis
-![IPL Player and Match Analysis](IPL_Player_and_Match_Analysis.png)
+![IPL Player and Match Analysis](./IPL_Player_and_Match_Analysis.png)
 
 ## 📁 Project Files
 - Power BI dashboard file (.pbix)
